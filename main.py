@@ -119,7 +119,7 @@ def contact_book():
                 delete_contact(contacts)
             elif choice == 5:
                 save_contacts(contacts)
-                print("👋 Goodbye!")
+                print("👋 Goodbye! ")
                 break
             else:
                 print("❌ Invalid option. Please choose 1-5.")
